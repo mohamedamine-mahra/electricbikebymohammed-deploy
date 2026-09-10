@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#1a3d3a"/>
+  <!-- bike frame + wheels -->
+  <circle cx="16" cy="42" r="9" fill="none" stroke="#5a5a5a" stroke-width="3.5"/>
+  <circle cx="48" cy="42" r="9" fill="none" stroke="#5a5a5a" stroke-width="3.5"/>
+  <path d="M16 42 L28 20 L40 20 L48 42 M28 20 L20 42 M36 20 L32 32 L20 42" fill="none" stroke="#5a5a5a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- lightning bolt -->
+  <path d="M35 8 L26 27 L33 27 L29 56 L42 24 L35 24 Z" fill="#F59E0B"/>
+</svg>

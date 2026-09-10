@@ -1,0 +1,5 @@
+# Electric Bike by Mohammed — Oujda
+User-agent: *
+Allow: /
+
+Sitemap: https://electricbikebymohammed.ma/sitemap.xml
